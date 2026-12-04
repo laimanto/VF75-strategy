@@ -1,7 +1,7 @@
 {
   "signal": "HOLD",
   "exit_reason": null,
-  "conditions_met": 5,
+  "conditions_met": 6,
   "conditions_total": 9,
   "conditions": {
     "pct_rank84": {
@@ -25,13 +25,13 @@
       "threshold": ">= -5.0%"
     },
     "vf75_below_ema63": {
-      "met": false,
-      "value": 20.531,
+      "met": true,
+      "value": 20.469,
       "threshold": "< EMA63 (20.518)"
     },
     "ema63_gap": {
       "met": true,
-      "value": -0.06,
+      "value": 0.24,
       "threshold": "<= 3.5000000000000004%"
     },
     "atr10_filter": {
