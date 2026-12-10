@@ -6,42 +6,42 @@
   "conditions": {
     "pct_rank84": {
       "met": false,
-      "value": 0.916,
+      "value": 0.831,
       "threshold": "<= 0.5"
     },
     "macd_5_13": {
       "met": false,
-      "value": -0.0608,
+      "value": -0.1709,
       "threshold": "> 0"
     },
     "roc_3m": {
       "met": true,
-      "value": 17.2,
+      "value": 10.53,
       "threshold": ">= -8.0%"
     },
     "roc_1m": {
       "met": true,
-      "value": 2.48,
+      "value": -2.47,
       "threshold": ">= -5.0%"
     },
     "vf75_below_ema63": {
       "met": false,
-      "value": 22.322,
-      "threshold": "< EMA63 (20.628)"
+      "value": 21.244,
+      "threshold": "< EMA63 (20.648)"
     },
     "ema63_gap": {
       "met": true,
-      "value": -8.21,
+      "value": -2.89,
       "threshold": "<= 3.5000000000000004%"
     },
     "atr10_filter": {
       "met": false,
-      "value": -2.489,
+      "value": -3.367,
       "threshold": "> -1.0"
     },
     "vix_spread": {
       "met": false,
-      "value": -0.49,
+      "value": 0.29,
       "threshold": "< -1.0"
     },
     "sl_cooldown": {
